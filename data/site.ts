@@ -128,7 +128,7 @@ const siteContent: Record<Locale, SiteContent> = {
       services: "Usluge",
       education: "Edukacija",
       contact: "Kontakt",
-      book: "Rezervisi",
+      book: "Rezerviši",
       switchLabel: "EN",
     },
     hero: {
@@ -136,7 +136,7 @@ const siteContent: Record<Locale, SiteContent> = {
       title: "Nega, stil i ",
       accent: "znanje",
       titleEnd: "na jednom mestu.",
-      primaryCta: "Zakazi termin odmah",
+      primaryCta: "Zakaži termin odmah",
       secondaryCta: "Instagram",
       badges: ["Premium pristup", "Individualna nega", "Edukacija i usluge"],
       ownerRole: "Noor Beauty Center · usluge i edukacija",
@@ -144,12 +144,12 @@ const siteContent: Record<Locale, SiteContent> = {
         {
           value: "15+",
           label: "Godina iskustva",
-          text: "Dugogodisnji rad, preciznost i postojan kvalitet.",
+          text: "Dugogodišnji rad, preciznost i postojan kvalitet.",
         },
         {
           value: "3",
           label: "Programa edukacije",
-          text: "Za pocetnike, napredne polaznike i kreativan nail art rad.",
+          text: "Za početnike, napredne polaznike i kreativan nail art rad.",
         },
       ],
     },
@@ -159,14 +159,14 @@ const siteContent: Record<Locale, SiteContent> = {
       accent: "preciznost",
       titleEnd: ", estetika i iskustvo.",
       paragraphs: [
-        "Noor Beauty Center nije samo salon, vec prostor u kome klijentkinje dolaze po kvalitet, urednost i osecaj sigurnosti. Fokus je na postojanom radu, cistoj estetici i individualnom pristupu.",
-        "Pored usluga, Noor razvija i edukacije za buduce nail artiste, tako da sajt pokazuje i lepotu rada i ozbiljnost znanja.",
+        "Noor Beauty Center nije samo salon, već prostor u kome klijentkinje dolaze po kvalitet, urednost i osećaj sigurnosti. Fokus je na postojanom radu, čistoj estetici i individualnom pristupu.",
+        "Pored usluga, Noor razvija i edukacije za buduće nail artiste, tako da sajt pokazuje i lepotu rada i ozbiljnost znanja.",
       ],
     },
     servicesSection: {
       eyebrow: "Usluge",
-      title: "Sve sto tvoji nokti ",
-      accent: "zasluzuju",
+      title: "Sve što tvoji nokti ",
+      accent: "zaslužuju",
     },
     services: [
       {
@@ -176,43 +176,43 @@ const siteContent: Record<Locale, SiteContent> = {
       },
       {
         title: "Gel lak",
-        description: "Postojan sjaj i besprekoran izgled kroz vise nedelja.",
+        description: "Postojan sjaj i besprekoran izgled kroz više nedelja.",
         price: "od 2.000 RSD",
       },
       {
         title: "Nadogradnja noktiju",
-        description: "Oblik, duzina i zavrsna obrada po zeljenom stilu.",
+        description: "Oblik, dužina i završna obrada po željenom stilu.",
         price: "od 3.000 RSD",
       },
       {
         title: "Korekcija",
-        description: "Osvezavanje izgleda i odrzavanje uredne, postojane forme.",
+        description: "Osvežavanje izgleda i održavanje uredne, postojane forme.",
         price: "od 2.500 RSD",
       },
     ],
     reviewsSection: {
       eyebrow: "Iskustva klijenata",
       title: "Klijentkinje koje se ",
-      accent: "vracaju",
+      accent: "vraćaju",
       reviews: [
         {
           name: "Milica S.",
-          text: "Najlepsi nokti koje sam ikada imala. Sve je uredno, precizno i trajno.",
+          text: "Najlepši nokti koje sam ikada imala. Sve je uredno, precizno i trajno.",
         },
         {
           name: "Jelena M.",
-          text: "Katarina radi savrseno, sve preporuke. Salon izgleda premium i oseca se kvalitet.",
+          text: "Katarina radi savršeno, sve preporuke. Salon izgleda premium i oseća se kvalitet.",
         },
         {
           name: "Ana P.",
-          text: "Edukacija je bila vrhunska. Sve jasno objasnjeno i prakticno.",
+          text: "Edukacija je bila vrhunska. Sve jasno objašnjeno i praktično.",
         },
       ],
     },
     gallerySection: {
       eyebrow: "Galerija",
-      title: "Nasi radovi",
-      description: "Pogledaj deo radova i estetiku koju klijentkinje mogu da ocekuju.",
+      title: "Naši radovi",
+      description: "Pogledaj deo radova i estetiku koju klijentkinje mogu da očekuju.",
     },
     galleryImages: [
       { src: "/images/gallery/nails-1.jpg", alt: "Elegant nude manicure", category: "Manikir" },
@@ -229,7 +229,7 @@ const siteContent: Record<Locale, SiteContent> = {
       title: "Edukacije ",
       accent: "uskoro",
       intro:
-        "Edukacije ce uskoro biti dostupne. Za vise informacija i prijave, javi se putem WhatsApp-a ili Instagrama.",
+        "Edukacije će uskoro biti dostupne. Za više informacija i prijave, javi se putem WhatsApp-a ili Instagrama.",
       note: "Soon education available.",
       whatsappCta: "Informacije na WhatsApp",
       instagramCta: "Pitaj na Instagramu",
@@ -238,23 +238,23 @@ const siteContent: Record<Locale, SiteContent> = {
       {
         level: "Osnovni nivo",
         title: "Osnovna edukacija",
-        description: "Za pocetnike koji zele jasan, praktican i profesionalan pocetak.",
+        description: "Za početnike koji žele jasan, praktičan i profesionalan početak.",
         items: [
           "Priprema prirodnog nokta",
           "Osnovna higijena i radni proces",
-          "Pravilno nanosenje materijala",
-          "Oblik i zavrsna obrada",
+          "Pravilno nanošenje materijala",
+          "Oblik i završna obrada",
         ],
       },
       {
         level: "Napredni nivo",
         title: "Napredna edukacija",
-        description: "Za usavrsavanje tehnike, preciznosti i premium zavrsnice rada.",
+        description: "Za usavršavanje tehnike, preciznosti i premium završnice rada.",
         items: [
           "Napredne forme i korekcije",
           "Brzi i uredniji rad",
           "Estetika detalja",
-          "Premium zavrsni izgled",
+          "Premium završni izgled",
         ],
       },
     ],

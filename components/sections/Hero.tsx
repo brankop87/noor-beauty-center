@@ -61,7 +61,7 @@ export default function Hero({ content }: HeroProps) {
           <div className="relative min-h-[420px] overflow-hidden rounded-[32px] border border-[#d5b065]/15 bg-[#241d1a] shadow-2xl shadow-black/20">
             <Image
               src="/images/kaca-hero.jpg"
-              alt="Katarina Jakovljevic - Noor Beauty Center"
+              alt="Katarina Jakovljević - Noor Beauty Center"
               fill
               className="object-cover object-top"
               priority
@@ -70,7 +70,7 @@ export default function Hero({ content }: HeroProps) {
             <div className="absolute bottom-5 left-5">
               <div className="inline-block rounded-2xl border border-[#d5b065]/15 bg-black/20 px-4 py-3 backdrop-blur-sm">
                 <div className="text-xs uppercase tracking-[0.18em] text-[#d5b065]">
-                  Katarina Jakovljevic
+                  Katarina Jakovljević
                 </div>
                 <div className="mt-1 text-sm text-neutral-200">
                   {content.hero.ownerRole}
